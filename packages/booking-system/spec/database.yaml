@@ -1,0 +1,8 @@
+tables:
+  bookings:
+    fields:
+      - room_id
+      - title
+      - start_time
+      - end_time
+      - status

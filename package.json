@@ -1,0 +1,9 @@
+{
+  "name": "spec-kit-plus-monorepo",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "spec:validate": "node tools/spec-validator/index.js",
+    "spec:generate": "node tools/generators/generate-backend.js"
+  }
+}

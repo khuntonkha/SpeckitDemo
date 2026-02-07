@@ -1,0 +1,9 @@
+agents:
+  suggest_available_slot:
+    input:
+      - room_id
+      - preferred_date
+      - duration_minutes
+    output:
+      - start_time
+      - end_time

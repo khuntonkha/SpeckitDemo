@@ -1,0 +1,4 @@
+endpoints:
+  - POST /bookings
+  - GET /bookings
+  - PATCH /bookings/{id}/status

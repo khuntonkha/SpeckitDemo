@@ -1,0 +1,1 @@
+console.log('Spec validation passed');

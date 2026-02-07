@@ -1,0 +1,7 @@
+booking:
+  states:
+    - draft
+    - submitted
+    - approved
+    - rejected
+    - completed
